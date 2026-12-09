@@ -42,6 +42,8 @@ From preparing your randomized adventure to completing your final championship b
 
 **No subscriptions. No locked features. No advertisements.**
 
+![Total Downloads](https://img.shields.io/github/downloads/Tru3onYT/Randomon-by-Tru3/total)
+
 ---
 
 ## Key Features
