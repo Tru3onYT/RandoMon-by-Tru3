@@ -1,8 +1,38 @@
-# RandoMon by Tru3 — v1.1.0
+<div align="center">
 
-### The Run Manager Update
+# RandoMon by Tru3
+
+### The Run Manager Update · v1.1.0
 
 **Randomize. Customize. Track. Control. Play.**
+
+[![Version](https://img.shields.io/badge/Version-v1.1.0-00BCD4?style=flat-square)](https://github.com/Tru3onYT/Randomon-by-Tru3/releases/tag/v1.1.0)
+![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4?style=flat-square&logo=windows)
+![Price](https://img.shields.io/badge/Price-Free-2EA44F?style=flat-square)
+![Pokémon generations](https://img.shields.io/badge/Pok%C3%A9mon-Gen%20I%E2%80%93IX-FFCB05?style=flat-square)
+
+![OBS Studio](https://img.shields.io/badge/OBS-Studio-302E31?style=flat-square&logo=obsstudio)
+![Twitch](https://img.shields.io/badge/Twitch-Integration-9146FF?style=flat-square&logo=twitch&logoColor=white)
+![Stream Deck](https://img.shields.io/badge/Stream%20Deck-15%20Actions-00BCD4?style=flat-square)
+
+**The all-in-one Pokémon randomizer, challenge manager, live party tracker, and streaming toolkit.**
+
+[![Download RandoMon](https://img.shields.io/badge/DOWNLOAD-RandoMon%20v1.1.0-008C95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tru3onYT/Randomon-by-Tru3/releases/download/v1.1.0/RandoMon_by_Tru3_Setup.exe)
+
+**1.58 GB · Single Windows installer · Completely free**
+
+[Release notes](https://github.com/Tru3onYT/Randomon-by-Tru3/releases/tag/v1.1.0) · [All releases](https://github.com/Tru3onYT/Randomon-by-Tru3/releases) · [Report an issue](https://github.com/Tru3onYT/Randomon-by-Tru3/issues)
+
+---
+
+[Features](#key-features) · [Installation](#installation-instructions) · [Randomization](#advanced-pokémon-randomization) · [Run Manager](#run-manager) · [Stream Deck](#elgato-stream-deck-integration) · [Overlays](#streaming-overlays)
+
+</div>
+
+> [!IMPORTANT]
+> **The optimized v1.1.0 installer is approximately 86.8% smaller.** Download one EXE instead of eight separate files. Java, .NET, randomization engines, and artwork are bundled. No BIN files are required.
+
+## About RandoMon
 
 RandoMon by Tru3 is a free, all-in-one Pokémon randomization, challenge management, live tracking, and livestreaming application designed for casual players, challenge runners, content creators, and livestreamers.
 
@@ -11,14 +41,6 @@ RandoMon combines advanced multi-generation Pokémon randomization, automated li
 From preparing your randomized adventure to completing your final championship battle, RandoMon provides the tools to manage your entire Pokémon journey.
 
 **No subscriptions. No locked features. No advertisements.**
-
-## Download
-
-**[Download RandoMon v1.1.0 — Latest Release](https://github.com/Tru3onYT/Randomon-by-Tru3/releases/latest)**
-
-**[View Release Notes and Changelog](https://github.com/Tru3onYT/Randomon-by-Tru3/releases/tag/v1.1.0)**
-
-Available for Windows 10 and Windows 11 (64-bit).
 
 ---
 
@@ -39,6 +61,95 @@ Available for Windows 10 and Windows 11 (64-bit).
 
 ---
 
+## Major Installer and Artwork Optimization
+
+The optimized v1.1.0 installer reduces the download size by approximately **86.8%** compared with the original v1.1.0 release, while retaining RandoMon's core randomization, challenge management, and livestreaming functionality.
+
+| Metric | Original v1.1.0 | Optimized v1.1.0 |
+|---|---:|---:|
+| Installer download size | ~12 GB | 1.58 GB |
+| Required download files | 8 | 1 |
+| HOME Animated artwork library | 6.15 GB | 831 MB |
+| HOME Animated sprites | 1,625 | 1,625 |
+
+All 1,625 HOME Animated sprites have been converted to animated WebP at a maximum dimension of 192 pixels. Animation playback, transparency, aspect ratios, and existing alternate-form artwork are retained. Visual quality was tested with a representative sample in both the native tracker and OBS Studio.
+
+The live tracker now uses HOME Animated artwork as its standard sprite library. Redundant artwork styles and their selection menus have been removed. Shiny Pokémon are identified with a shiny indicator rather than separate shiny artwork. Overlay layout presets and customization remain available.
+
+These changes affect only live tracker artwork and packaging; in-game color randomization is unchanged.
+
+---
+
+## Installation Instructions
+
+RandoMon v1.1.0 is available as a single executable installer of approximately **1.58 GB**.
+
+### Step 1 — Download
+
+**[Download the installer directly](https://github.com/Tru3onYT/Randomon-by-Tru3/releases/download/v1.1.0/RandoMon_by_Tru3_Setup.exe)**
+
+Alternatively, visit the [Latest Release](https://github.com/Tru3onYT/Randomon-by-Tru3/releases/latest) page and download `RandoMon_by_Tru3_Setup.exe` from the Assets section.
+
+### Step 2 — Install
+
+1. Run `RandoMon_by_Tru3_Setup.exe`.
+2. Follow the on-screen installation instructions.
+3. Optionally select the RandoMon Stream Deck plugin.
+4. Complete installation.
+5. Launch RandoMon by Tru3 and begin configuring your games.
+
+> [!TIP]
+> Only one download is required.
+
+Required Java and .NET runtimes, integrated randomization engines, application dependencies, and supporting artwork are bundled with the installer to simplify installation.
+
+The automatically generated GitHub source code archives are not the application installer.
+
+### Existing Users
+
+Users who previously installed the original v1.1.0 release can download the optimized installer and install it over their existing installation. Back up your game files, save data, and settings before upgrading.
+
+### Optional Stream Deck Installation
+
+Users who own a compatible Elgato Stream Deck can select the optional plugin installation task during setup.
+
+Close the Stream Deck software before installing or updating the plugin.
+
+Once installation is complete, reopen Stream Deck and locate the RandoMon action category.
+
+Users without a Stream Deck can leave this option unchecked without affecting RandoMon's other functionality.
+
+---
+
+## System Requirements
+
+### Required
+
+- Windows 10 or Windows 11 (64-bit)
+- Sufficient available storage for installation and randomized game exports
+- Legally obtained Pokémon game files
+- A compatible emulator for applicable features
+
+### Recommended
+
+- Modern multi-core processor
+- At least 8 GB of RAM
+- SSD storage
+- Additional available storage for temporary randomization files
+
+### Optional
+
+- OBS Studio or TikTok LIVE Studio
+- Twitch account
+- Compatible Elgato Stream Deck
+- Stream Deck software 7.1 or later
+
+Additional memory and storage may improve performance when randomizing larger Nintendo 3DS and Nintendo Switch games.
+
+Emulators and Pokémon game files are not included.
+
+---
+
 ## Advanced Pokémon Randomization
 
 RandoMon provides randomization support across Generations I–IX, with available settings varying by game and generation.
@@ -47,7 +158,8 @@ Version 1.1.0 significantly expands the available randomization configurations, 
 
 Rather than relying exclusively on basic enable-and-disable settings, RandoMon provides detailed, category-specific customization through its Advanced Settings interface.
 
-### Randomization Features
+<details>
+<summary><strong>View all randomization options</strong></summary>
 
 - Randomized starter Pokémon
 - Randomized wild encounters
@@ -66,6 +178,8 @@ Rather than relying exclusively on basic enable-and-disable settings, RandoMon p
 - Integrated randomization engines
 - Automatic randomized game exports
 - Independently saved game configurations
+
+</details>
 
 Available options depend on the selected game and its associated randomization engine.
 
@@ -90,7 +204,8 @@ Pokémon can receive entirely new color palettes based on their resulting random
 | Random Color Replacement | Generates new color combinations for Pokémon. |
 | Type-Based Color Replacement | Generates color palettes based on each Pokémon's resulting typing, including randomized typings. |
 
-### Additional Color Features
+<details>
+<summary><strong>View additional color randomization features</strong></summary>
 
 - Multiple color palettes for each Pokémon type
 - Dual-type color combinations
@@ -100,6 +215,8 @@ Pokémon can receive entirely new color palettes based on their resulting random
 - Automatic integration with randomized game exports
 - Optimized native texture processing
 - Adjustable processor utilization for Nintendo 3DS recoloring
+
+</details>
 
 ### Color Randomization — Supported Games
 
@@ -147,8 +264,10 @@ RandoMon communicates with compatible emulators to retrieve party information th
 - Automatic party detection
 - Real-time Pokémon party updates
 - Pokémon names, nicknames, levels, and health information where supported
-- Pokémon sprite and artwork integration
-- Supported alternate forms and shiny Pokémon
+- Optimized 192 px HOME Animated WebP artwork
+- 1,625 bundled animated sprites
+- Supported alternate forms, Mega Evolutions, and regional variants
+- Shiny Pokémon detection and visual indicators
 - Automatic party slot updates
 - Emulator integration
 - Customizable streaming overlays
@@ -158,6 +277,8 @@ RandoMon communicates with compatible emulators to retrieve party information th
 - On-demand browser-source refresh
 - OBS Studio and TikTok LIVE Studio compatibility
 - Stream Deck start and stop controls
+
+HOME Animated artwork is used for all tracker layouts. Shiny Pokémon display standard artwork with a shiny indicator. Overlay styles remain independently customizable.
 
 Live tracking availability and functionality vary by game, emulator, and supported game version.
 
@@ -287,7 +408,8 @@ Control RandoMon directly from your Stream Deck without leaving your game or man
 
 The dedicated RandoMon Stream Deck plugin includes **15 individually assignable actions**, custom 144 × 144 button artwork, dynamic counters, connection indicators, and press-and-hold functionality.
 
-### Available Stream Deck Actions
+<details>
+<summary><strong>View all 15 Stream Deck actions and press / hold controls</strong></summary>
 
 | Action | Press | Hold |
 |---|---|---|
@@ -306,6 +428,8 @@ The dedicated RandoMon Stream Deck plugin includes **15 individually assignable 
 | Reset All | — | Reset challenge progress |
 | Run Attempt Counter | Increase attempt count | Reset count |
 | Pokémon Caught Counter | Increase capture count | Reset count |
+
+</details>
 
 ### Additional Stream Deck Features
 
@@ -366,9 +490,11 @@ RandoMon provides independently managed browser-source overlays, allowing conten
 | Perk Wheel | `http://127.0.0.1:8765/overlay/perkwheel` |
 | Championship Wheel | `http://127.0.0.1:8765/overlay/championshipwheel` |
 
-RandoMon must be running for its local browser-source overlays to function.
+> [!NOTE]
+> RandoMon must be running for its local browser-source overlays to function.
 
-### Recommended Browser Source Dimensions
+<details>
+<summary><strong>View recommended browser-source dimensions</strong></summary>
 
 | Overlay | Width | Height |
 |---|---:|---:|
@@ -380,13 +506,16 @@ RandoMon must be running for its local browser-source overlays to function.
 
 These dimensions can be adjusted to accommodate individual streaming layouts.
 
+</details>
+
 ### Supported Streaming Software
 
 - OBS Studio
 - TikTok LIVE Studio
 - Other compatible window and browser capture applications
 
-**TikTok LIVE Studio users:** If RandoMon's overlay appears blank when using window capture, launch RandoMon before opening TikTok LIVE Studio.
+> [!TIP]
+> **TikTok LIVE Studio users:** If RandoMon's overlay appears blank when using window capture, launch RandoMon before opening TikTok LIVE Studio.
 
 **Existing RandoMon users:** Version 1.1.0 introduces independent overlay URLs. Previously configured browser sources may need to be updated.
 
@@ -408,86 +537,6 @@ Actual performance varies depending on hardware, game selection, and randomizati
 
 ---
 
-## Installation Instructions
-
-**IMPORTANT: RandoMon uses a segmented installer. You must download every required installer file listed under the Assets section of the latest release.**
-
-The installer is separated into multiple files to accommodate GitHub's individual file size restrictions.
-
-### Step 1 — Download
-
-Visit the [Latest Release](https://github.com/Tru3onYT/Randomon-by-Tru3/releases/latest) page.
-
-For version 1.1.0, download the following eight files:
-
-- `RandoMon_by_Tru3_Setup.exe`
-- `RandoMon_by_Tru3_Setup-1.bin`
-- `RandoMon_by_Tru3_Setup-2.bin`
-- `RandoMon_by_Tru3_Setup-3.bin`
-- `RandoMon_by_Tru3_Setup-4.bin`
-- `RandoMon_by_Tru3_Setup-5.bin`
-- `RandoMon_by_Tru3_Setup-6.bin`
-- `RandoMon_by_Tru3_Setup-7.bin`
-
-The complete v1.1.0 installer download is approximately 12 GB.
-
-### Step 2 — Install
-
-1. Place every downloaded installer file into the same folder.
-2. Do not rename, extract, or individually open the `.bin` files.
-3. Run `RandoMon_by_Tru3_Setup.exe`.
-4. Follow the on-screen installation instructions.
-5. Optionally select the RandoMon Stream Deck plugin.
-6. Complete installation.
-7. Launch RandoMon by Tru3 and begin configuring your games.
-
-**The installation will not complete if any required installer segment is missing.**
-
-Required Java and .NET runtimes, integrated randomization engines, application dependencies, and supporting artwork are bundled with the installer to simplify installation.
-
-The automatically generated GitHub source code archives are not the application installer.
-
-### Optional Stream Deck Installation
-
-Users who own a compatible Elgato Stream Deck can select the optional plugin installation task during setup.
-
-Close the Stream Deck software before installing or updating the plugin.
-
-Once installation is complete, reopen Stream Deck and locate the RandoMon action category.
-
-Users without a Stream Deck can leave this option unchecked without affecting RandoMon's other functionality.
-
----
-
-## System Requirements
-
-### Required
-
-- Windows 10 or Windows 11 (64-bit)
-- Sufficient available storage for installation and randomized game exports
-- Legally obtained Pokémon game files
-- A compatible emulator for applicable features
-
-### Recommended
-
-- Modern multi-core processor
-- At least 8 GB of RAM
-- SSD storage
-- Additional available storage for temporary randomization files
-
-### Optional
-
-- OBS Studio or TikTok LIVE Studio
-- Twitch account
-- Compatible Elgato Stream Deck
-- Stream Deck software 7.1 or later
-
-Additional memory and storage may improve performance when randomizing larger Nintendo 3DS and Nintendo Switch games.
-
-Emulators and Pokémon game files are not included.
-
----
-
 ## Known Limitations
 
 RandoMon is actively developed, and some limitations may remain despite extensive development testing.
@@ -498,13 +547,15 @@ RandoMon is actively developed, and some limitations may remain despite extensiv
 - Nintendo 3DS and Nintendo Switch randomization may require substantial temporary storage.
 - Live tracking requires compatible emulator configurations and supported game versions.
 - Pokémon menu icons, tracker artwork, and other static sprites may retain their original colors when 3D models are recolored.
+- Live tracking uses HOME Animated artwork only; alternative sprite libraries are no longer bundled. Shiny Pokémon use standard artwork with a visual shiny indicator.
 - Individual game configurations and uncommon combinations of randomization settings may produce unexpected behavior.
 - Badge acquisition currently requires manual input through RandoMon or Stream Deck.
 - Cagelock rewards are selected automatically by the wheels but must be applied by the player.
 - Twitch may occasionally require renewed authorization if existing credentials expire or are revoked.
 - The Stream Deck plugin is distributed through the RandoMon installer rather than the Elgato Marketplace.
 
-Users are encouraged to retain backups of their original game files and save data.
+> [!WARNING]
+> Back up original game files and save data before randomizing or upgrading.
 
 ---
 
@@ -587,6 +638,8 @@ Since its initial release, RandoMon has grown into something considerably larger
 
 With the introduction of advanced randomization settings, Run Manager, native Twitch integration, interactive streaming overlays, customizable reward wheels, and dedicated Stream Deck controls, RandoMon now provides a complete toolkit for managing and broadcasting Pokémon adventures.
 
+The optimized v1.1.0 installer makes these tools more accessible, reducing the download from approximately 12 GB to 1.58 GB in a single executable.
+
 As a Pokémon player and livestreamer myself, many of these features were developed to solve inconveniences I personally encountered while playing and streaming.
 
 My goal is to make these tools available to everyone without subscriptions, paywalls, advertisements, or locked premium features.
@@ -597,6 +650,14 @@ Thank you for downloading, playing, and supporting the project.
 
 **Built by a Pokémon streamer, for Pokémon players and streamers.**
 
-### RandoMon by Tru3
+**One application. One installer. Endless adventures.**
 
-**Your game. Your rules. Your adventure.**
+**RandoMon by Tru3 — Your game. Your rules. Your adventure.**
+
+---
+
+<div align="center">
+
+[Download RandoMon](https://github.com/Tru3onYT/Randomon-by-Tru3/releases/latest) · [Report a bug](https://github.com/Tru3onYT/Randomon-by-Tru3/issues) · [Back to top](#randomon-by-tru3)
+
+</div>
