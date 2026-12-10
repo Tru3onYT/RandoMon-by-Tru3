@@ -14,6 +14,7 @@
 ![OBS Studio](https://img.shields.io/badge/OBS-Studio-302E31?style=flat-square&logo=obsstudio)
 ![Twitch](https://img.shields.io/badge/Twitch-Integration-9146FF?style=flat-square&logo=twitch&logoColor=white)
 ![Stream Deck](https://img.shields.io/badge/Stream%20Deck-15%20Actions-00BCD4?style=flat-square)
+![Total Downloads](https://img.shields.io/github/downloads/Tru3onYT/Randomon-by-Tru3/total)
 
 **The all-in-one Pokémon randomizer, challenge manager, live party tracker, and streaming toolkit.**
 
@@ -41,8 +42,6 @@ RandoMon combines advanced multi-generation Pokémon randomization, automated li
 From preparing your randomized adventure to completing your final championship battle, RandoMon provides the tools to manage your entire Pokémon journey.
 
 **No subscriptions. No locked features. No advertisements.**
-
-![Total Downloads](https://img.shields.io/github/downloads/Tru3onYT/Randomon-by-Tru3/total)
 
 ---
 
