@@ -1,4 +1,3 @@
-[google59305cd9154ed905.html](https://github.com/user-attachments/files/36241066/google59305cd9154ed905.html)
 <div align="center">
 
 # RandoMon by Tru3
