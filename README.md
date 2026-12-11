@@ -1,3 +1,5 @@
+<meta name="google-site-verification" content="o6gukiPhl_uzXeOTNRfSOBCn_2GVrZqeF6t9QxePL6s" />
+
 <div align="center">
 
 # RandoMon by Tru3
